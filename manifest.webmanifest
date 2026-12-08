@@ -1,0 +1,25 @@
+{
+  "name": "专注学堂 · 在线体验版",
+  "short_name": "专注学堂",
+  "description": "高考/中考英语记忆曲线、九大模块与 5★ 精选资料在线体验版",
+  "start_url": "./m.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8fb",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./icon-180x180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
